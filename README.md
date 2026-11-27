@@ -14,11 +14,11 @@
 ### GitHub Activity 
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#33](https://github.com/richardcase/skills/issues/33) in [richardcase/skills](https://github.com/richardcase/skills)
-2. ℹ️ Assigned PR [#272](https://github.com/k3s-io/cluster-api-k3s/pull/272) in [k3s-io/cluster-api-k3s](https://github.com/k3s-io/cluster-api-k3s)
-3. ℹ️ Assigned PR [#272](https://github.com/k3s-io/cluster-api-k3s/pull/272) in [k3s-io/cluster-api-k3s](https://github.com/k3s-io/cluster-api-k3s)
-4. 💪 Opened PR [#272](https://github.com/k3s-io/cluster-api-k3s/pull/272) in [k3s-io/cluster-api-k3s](https://github.com/k3s-io/cluster-api-k3s)
-5. 🗣 Commented on [#266](https://github.com/k3s-io/cluster-api-k3s/pull/266#issuecomment-7169312443) in [k3s-io/cluster-api-k3s](https://github.com/k3s-io/cluster-api-k3s)
+1. ❗ Opened issue [#35](https://github.com/richardcase/skills/issues/35) in [richardcase/skills](https://github.com/richardcase/skills)
+2. ❗ Opened issue [#34](https://github.com/richardcase/skills/issues/34) in [richardcase/skills](https://github.com/richardcase/skills)
+3. ❗ Opened issue [#33](https://github.com/richardcase/skills/issues/33) in [richardcase/skills](https://github.com/richardcase/skills)
+4. ℹ️ Assigned PR [#272](https://github.com/k3s-io/cluster-api-k3s/pull/272) in [k3s-io/cluster-api-k3s](https://github.com/k3s-io/cluster-api-k3s)
+5. ℹ️ Assigned PR [#272](https://github.com/k3s-io/cluster-api-k3s/pull/272) in [k3s-io/cluster-api-k3s](https://github.com/k3s-io/cluster-api-k3s)
 <!--END_SECTION:activity-->
 
 ### GitHub Stats
