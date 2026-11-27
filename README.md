@@ -14,11 +14,11 @@
 ### GitHub Activity 
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#272](https://github.com/k3s-io/cluster-api-k3s/pull/272) in [k3s-io/cluster-api-k3s](https://github.com/k3s-io/cluster-api-k3s)
+1. ❗ Opened issue [#33](https://github.com/richardcase/skills/issues/33) in [richardcase/skills](https://github.com/richardcase/skills)
 2. ℹ️ Assigned PR [#272](https://github.com/k3s-io/cluster-api-k3s/pull/272) in [k3s-io/cluster-api-k3s](https://github.com/k3s-io/cluster-api-k3s)
-3. 💪 Opened PR [#272](https://github.com/k3s-io/cluster-api-k3s/pull/272) in [k3s-io/cluster-api-k3s](https://github.com/k3s-io/cluster-api-k3s)
-4. 🗣 Commented on [#266](https://github.com/k3s-io/cluster-api-k3s/pull/266#issuecomment-7169312443) in [k3s-io/cluster-api-k3s](https://github.com/k3s-io/cluster-api-k3s)
-5. 🗣 Commented on [#5812](https://github.com/kubernetes-sigs/cluster-api-provider-aws/pull/5812#issuecomment-6976740565) in [kubernetes-sigs/cluster-api-provider-aws](https://github.com/kubernetes-sigs/cluster-api-provider-aws)
+3. ℹ️ Assigned PR [#272](https://github.com/k3s-io/cluster-api-k3s/pull/272) in [k3s-io/cluster-api-k3s](https://github.com/k3s-io/cluster-api-k3s)
+4. 💪 Opened PR [#272](https://github.com/k3s-io/cluster-api-k3s/pull/272) in [k3s-io/cluster-api-k3s](https://github.com/k3s-io/cluster-api-k3s)
+5. 🗣 Commented on [#266](https://github.com/k3s-io/cluster-api-k3s/pull/266#issuecomment-7169312443) in [k3s-io/cluster-api-k3s](https://github.com/k3s-io/cluster-api-k3s)
 <!--END_SECTION:activity-->
 
 ### GitHub Stats
