@@ -14,11 +14,11 @@
 ### GitHub Activity 
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#161](https://github.com/richardcase/satchel/pull/161) in [richardcase/satchel](https://github.com/richardcase/satchel)
-2. ❗ Opened issue [#35](https://github.com/richardcase/skills/issues/35) in [richardcase/skills](https://github.com/richardcase/skills)
-3. ❗ Opened issue [#34](https://github.com/richardcase/skills/issues/34) in [richardcase/skills](https://github.com/richardcase/skills)
-4. ❗ Opened issue [#33](https://github.com/richardcase/skills/issues/33) in [richardcase/skills](https://github.com/richardcase/skills)
-5. ℹ️ Assigned PR [#272](https://github.com/k3s-io/cluster-api-k3s/pull/272) in [k3s-io/cluster-api-k3s](https://github.com/k3s-io/cluster-api-k3s)
+1. 🎉 Merged PR [#161](https://github.com/richardcase/satchel/pull/161) in [richardcase/satchel](https://github.com/richardcase/satchel)
+2. 💪 Opened PR [#161](https://github.com/richardcase/satchel/pull/161) in [richardcase/satchel](https://github.com/richardcase/satchel)
+3. ❗ Opened issue [#35](https://github.com/richardcase/skills/issues/35) in [richardcase/skills](https://github.com/richardcase/skills)
+4. ❗ Opened issue [#34](https://github.com/richardcase/skills/issues/34) in [richardcase/skills](https://github.com/richardcase/skills)
+5. ❗ Opened issue [#33](https://github.com/richardcase/skills/issues/33) in [richardcase/skills](https://github.com/richardcase/skills)
 <!--END_SECTION:activity-->
 
 ### GitHub Stats
