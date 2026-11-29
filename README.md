@@ -14,11 +14,11 @@
 ### GitHub Activity 
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#161](https://github.com/richardcase/satchel/pull/161) in [richardcase/satchel](https://github.com/richardcase/satchel)
-2. 💪 Opened PR [#161](https://github.com/richardcase/satchel/pull/161) in [richardcase/satchel](https://github.com/richardcase/satchel)
-3. ❗ Opened issue [#35](https://github.com/richardcase/skills/issues/35) in [richardcase/skills](https://github.com/richardcase/skills)
-4. ❗ Opened issue [#34](https://github.com/richardcase/skills/issues/34) in [richardcase/skills](https://github.com/richardcase/skills)
-5. ❗ Opened issue [#33](https://github.com/richardcase/skills/issues/33) in [richardcase/skills](https://github.com/richardcase/skills)
+1. 🔒 Closed issue [#156](https://github.com/richardcase/satchel/issues/156) in [richardcase/satchel](https://github.com/richardcase/satchel)
+2. 🎉 Merged PR [#163](https://github.com/richardcase/satchel/pull/163) in [richardcase/satchel](https://github.com/richardcase/satchel)
+3. 💪 Opened PR [#163](https://github.com/richardcase/satchel/pull/163) in [richardcase/satchel](https://github.com/richardcase/satchel)
+4. 🔒 Closed issue [#122](https://github.com/richardcase/satchel/issues/122) in [richardcase/satchel](https://github.com/richardcase/satchel)
+5. 🔒 Closed issue [#103](https://github.com/richardcase/satchel/issues/103) in [richardcase/satchel](https://github.com/richardcase/satchel)
 <!--END_SECTION:activity-->
 
 ### GitHub Stats
