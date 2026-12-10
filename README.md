@@ -14,11 +14,11 @@
 ### GitHub Activity 
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#6298](https://github.com/kubernetes-sigs/cluster-api-provider-aws/pull/6298#issuecomment-7491459578) in [kubernetes-sigs/cluster-api-provider-aws](https://github.com/kubernetes-sigs/cluster-api-provider-aws)
-2. 🗣 Commented on [#14605](https://github.com/kubernetes-sigs/cluster-api/pull/14605#issuecomment-7491421698) in [kubernetes-sigs/cluster-api](https://github.com/kubernetes-sigs/cluster-api)
-3. 🎉 Merged PR [#165](https://github.com/richardcase/satchel/pull/165) in [richardcase/satchel](https://github.com/richardcase/satchel)
-4. 💪 Opened PR [#165](https://github.com/richardcase/satchel/pull/165) in [richardcase/satchel](https://github.com/richardcase/satchel)
-5. 🗣 Commented on [#5126](https://github.com/kubernetes/org/issues/5126#issuecomment-7424425405) in [kubernetes/org](https://github.com/kubernetes/org)
+1. 🗣 Commented on [#6337](https://github.com/kubernetes-sigs/cluster-api-provider-aws/pull/6337#issuecomment-7584713380) in [kubernetes-sigs/cluster-api-provider-aws](https://github.com/kubernetes-sigs/cluster-api-provider-aws)
+2. 🗣 Commented on [#6298](https://github.com/kubernetes-sigs/cluster-api-provider-aws/pull/6298#issuecomment-7491459578) in [kubernetes-sigs/cluster-api-provider-aws](https://github.com/kubernetes-sigs/cluster-api-provider-aws)
+3. 🗣 Commented on [#14605](https://github.com/kubernetes-sigs/cluster-api/pull/14605#issuecomment-7491421698) in [kubernetes-sigs/cluster-api](https://github.com/kubernetes-sigs/cluster-api)
+4. 🎉 Merged PR [#165](https://github.com/richardcase/satchel/pull/165) in [richardcase/satchel](https://github.com/richardcase/satchel)
+5. 💪 Opened PR [#165](https://github.com/richardcase/satchel/pull/165) in [richardcase/satchel](https://github.com/richardcase/satchel)
 <!--END_SECTION:activity-->
 
 ### GitHub Stats
