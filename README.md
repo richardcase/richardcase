@@ -14,11 +14,11 @@
 ### GitHub Activity 
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1476](https://github.com/liquidmetal-dev/flintlock/pull/1476) in [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flintlock)
-2. ❗ Opened issue [#73](https://github.com/liquidmetal-dev/fl/issues/73) in [liquidmetal-dev/fl](https://github.com/liquidmetal-dev/fl)
-3. ❗ Opened issue [#24](https://github.com/liquidmetal-dev/controller-pkg/issues/24) in [liquidmetal-dev/controller-pkg](https://github.com/liquidmetal-dev/controller-pkg)
-4. ❗ Opened issue [#177](https://github.com/liquidmetal-dev/battery/issues/177) in [liquidmetal-dev/battery](https://github.com/liquidmetal-dev/battery)
-5. 🎉 Merged PR [#1472](https://github.com/liquidmetal-dev/flintlock/pull/1472) in [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flintlock)
+1. 🗣 Commented on [#1633](https://github.com/kubernetes-sigs/image-builder/issues/1633#issuecomment-7774525334) in [kubernetes-sigs/image-builder](https://github.com/kubernetes-sigs/image-builder)
+2. 🗣 Commented on [#1633](https://github.com/kubernetes-sigs/image-builder/issues/1633#issuecomment-7774484664) in [kubernetes-sigs/image-builder](https://github.com/kubernetes-sigs/image-builder)
+3. 🗣 Commented on [#1633](https://github.com/kubernetes-sigs/image-builder/issues/1633#issuecomment-7774460500) in [kubernetes-sigs/image-builder](https://github.com/kubernetes-sigs/image-builder)
+4. 💪 Opened PR [#1476](https://github.com/liquidmetal-dev/flintlock/pull/1476) in [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flintlock)
+5. ❗ Opened issue [#73](https://github.com/liquidmetal-dev/fl/issues/73) in [liquidmetal-dev/fl](https://github.com/liquidmetal-dev/fl)
 <!--END_SECTION:activity-->
 
 ### GitHub Stats
