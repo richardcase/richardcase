@@ -14,11 +14,11 @@
 ### GitHub Activity 
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1633](https://github.com/kubernetes-sigs/image-builder/issues/1633#issuecomment-7774525334) in [kubernetes-sigs/image-builder](https://github.com/kubernetes-sigs/image-builder)
-2. 🗣 Commented on [#1633](https://github.com/kubernetes-sigs/image-builder/issues/1633#issuecomment-7774484664) in [kubernetes-sigs/image-builder](https://github.com/kubernetes-sigs/image-builder)
-3. 🗣 Commented on [#1633](https://github.com/kubernetes-sigs/image-builder/issues/1633#issuecomment-7774460500) in [kubernetes-sigs/image-builder](https://github.com/kubernetes-sigs/image-builder)
-4. 💪 Opened PR [#1476](https://github.com/liquidmetal-dev/flintlock/pull/1476) in [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flintlock)
-5. ❗ Opened issue [#73](https://github.com/liquidmetal-dev/fl/issues/73) in [liquidmetal-dev/fl](https://github.com/liquidmetal-dev/fl)
+1. 🗣 Commented on [#1605](https://github.com/kubernetes-sigs/image-builder/issues/1605#issuecomment-7799732176) in [kubernetes-sigs/image-builder](https://github.com/kubernetes-sigs/image-builder)
+2. 🗣 Commented on [#1246](https://github.com/kubernetes-sigs/image-builder/issues/1246#issuecomment-7799679015) in [kubernetes-sigs/image-builder](https://github.com/kubernetes-sigs/image-builder)
+3. 🗣 Commented on [#1633](https://github.com/kubernetes-sigs/image-builder/issues/1633#issuecomment-7774525334) in [kubernetes-sigs/image-builder](https://github.com/kubernetes-sigs/image-builder)
+4. 🗣 Commented on [#1633](https://github.com/kubernetes-sigs/image-builder/issues/1633#issuecomment-7774484664) in [kubernetes-sigs/image-builder](https://github.com/kubernetes-sigs/image-builder)
+5. 🗣 Commented on [#1633](https://github.com/kubernetes-sigs/image-builder/issues/1633#issuecomment-7774460500) in [kubernetes-sigs/image-builder](https://github.com/kubernetes-sigs/image-builder)
 <!--END_SECTION:activity-->
 
 ### GitHub Stats
