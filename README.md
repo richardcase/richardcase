@@ -14,11 +14,11 @@
 ### GitHub Activity 
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#1476](https://github.com/liquidmetal-dev/flintlock/pull/1476) in [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flintlock)
-2. 🎉 Merged PR [#1518](https://github.com/liquidmetal-dev/flintlock/pull/1518) in [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flintlock)
-3. ℹ️ Labeled PR [#1518](https://github.com/liquidmetal-dev/flintlock/pull/1518) in [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flintlock)
-4. 💪 Opened PR [#1518](https://github.com/liquidmetal-dev/flintlock/pull/1518) in [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flintlock)
-5. ℹ️ Labeled PR [#1404](https://github.com/liquidmetal-dev/flintlock/pull/1404) in [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flintlock)
+1. 🎉 Merged PR [#1520](https://github.com/liquidmetal-dev/flintlock/pull/1520) in [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flintlock)
+2. ℹ️ Labeled PR [#1520](https://github.com/liquidmetal-dev/flintlock/pull/1520) in [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flintlock)
+3. ℹ️ Labeled PR [#1520](https://github.com/liquidmetal-dev/flintlock/pull/1520) in [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flintlock)
+4. 💪 Opened PR [#1520](https://github.com/liquidmetal-dev/flintlock/pull/1520) in [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flintlock)
+5. ℹ️ Labeled PR [#1476](https://github.com/liquidmetal-dev/flintlock/pull/1476) in [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flintlock)
 <!--END_SECTION:activity-->
 
 ### GitHub Stats
